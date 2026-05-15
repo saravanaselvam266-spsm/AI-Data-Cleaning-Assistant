@@ -1,0 +1,7 @@
+id,name,age,salary,city
+1,John,25,50000,Chennai
+2,,30,60000,Bangalore
+3,Mike,,70000,
+4,John,25,50000,Chennai
+4,John,25,50000,Chennai
+5,David,40,,Mumbai
